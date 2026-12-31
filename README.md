@@ -21,6 +21,7 @@ A list of cyber security companies or companies that have their own Cyber Securi
     <li><a href="https://compliancewing.com/" target="_blank">ComplianceWing</a></li>
     <li><a href="https://www.systemsltd.com/" target="_blank">System.Ltd</a></li>
     <li><a href="https://www.kualitatem.com/" target="_blank">Kualitatem PTV LTD</a></li>
+    <li><a href="https://farsec.com.pk/" target="_blank">FarSec Cyber Security</a></li>
 </ol>
 
 <h2>Companies that are providing SOC Services</h2>
